@@ -8,7 +8,7 @@ const portfolio = {
     "perfil": {
         "nome": "Cauã Dias",
         "cargo": "Estudante de Tecnologia | Desenvolvedor(a)",
-        "resumo": "Jogadora profissional de vôlei | Oposta/Ponteira",
+        "resumo": "Estudante de tecnologia apaixonado por vôlei e pela Rosamaria Montibeller",
         "foto": "https://cdn.folhape.com.br/img/c/800/600/dn_arquivo/2021/12/rosamaria.jpg",
         "links": [
             {
@@ -26,7 +26,7 @@ const portfolio = {
             "id": "sobre",
             "titulo": "Sobre mim",
             "tipo": "texto",
-            "conteudo": "Comecei minha carreira no vôlei ainda nas categorias de base, até conquistar uma vaga na Seleção Brasileira em 2015. Ao longo da minha trajetória, joguei em clubes do Brasil e do exterior, participando de importantes competições internacionais. Conquistei a medalha de prata nas Olimpíadas de Tóquio, em 2020, e a medalha de bronze em Paris, em 2024. Minha carreira é marcada por dedicação, conquistas e muito amor pelo esporte."
+            "conteudo": "Sou uma pessoa dedicada, curiosa e determinada, que gosta de aprender coisas novas e enfrentar desafios. Sou apaixonado por tecnologia, gosto de vôlei e tenho uma grande admiração pela jogadora Rosamaria Montibeller. Valorizo o trabalho em equipe e estou sempre buscando evoluir pessoal e profissionalmente."
         },
         {
             "id": "habilidades",
