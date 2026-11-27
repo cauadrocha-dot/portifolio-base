@@ -16,8 +16,8 @@ const portfolio = {
                 "url": "https://github.com"
             },
             {
-                "rotulo": "LinkedIn",
-                "url": "https://linkedin.com"
+                "rotulo": "Instagram",
+                "url": "https://www.instagram.com/"
             }
         ]
     },
