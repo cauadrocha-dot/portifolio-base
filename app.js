@@ -1,15 +1,15 @@
 const portfolio = {
-    "tema": {
-        "corPrimaria": "#2563eb",
-        "corFundo": "#0f172a",
-        "corCard": "#1e293b",
-        "corTexto": "#f8fafc"
-    },
+  "tema": {
+    "corPrimaria": "#D49B00",
+    "corFundo": "#FFF3C4",
+    "corCard": "#FFE08A",
+    "corTexto": "#493713"
+},
     "perfil": {
         "nome": "Cauã Dias",
         "cargo": "Estudante de Tecnologia | Desenvolvedor(a)",
-        "resumo": "Apaixonado por resolver problemas com código, aprender novas tecnologias e construir projetos práticos.",
-        "foto": "./assets/avatar-placeholder.png",
+        "resumo": "Jogadora profissional de vôlei | Oposta/Ponteira",
+        "foto": "https://cdn.folhape.com.br/img/c/800/600/dn_arquivo/2021/12/rosamaria.jpg",
         "links": [
             {
                 "rotulo": "GitHub",
@@ -26,7 +26,7 @@ const portfolio = {
             "id": "sobre",
             "titulo": "Sobre mim",
             "tipo": "texto",
-            "conteudo": "Escreva aqui um parágrafo contando sua trajetória, interesses e o que você busca na área de tecnologia."
+            "conteudo": "Comecei minha carreira no vôlei ainda nas categorias de base, até conquistar uma vaga na Seleção Brasileira em 2015. Ao longo da minha trajetória, joguei em clubes do Brasil e do exterior, participando de importantes competições internacionais. Conquistei a medalha de prata nas Olimpíadas de Tóquio, em 2020, e a medalha de bronze em Paris, em 2024. Minha carreira é marcada por dedicação, conquistas e muito amor pelo esporte."
         },
         {
             "id": "habilidades",
