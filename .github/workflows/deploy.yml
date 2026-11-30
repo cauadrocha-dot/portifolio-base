@@ -31,6 +31,9 @@ jobs:
       - name: 3. Instalar Vercel CLI
         run: npm install --global vercel@latest
 
+      - name: 4.0 Pull na Vercel
+       run: vercel pull --yes --token=${{ secrets.VERCEL_TOKEN }}
+
       - name: 4. Build de Produção na Vercel
         run: vercel build --prod --token=${{ secrets.VERCEL_TOKEN }}
 
