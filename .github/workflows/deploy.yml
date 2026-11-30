@@ -1,0 +1,38 @@
+name: CI/CD - Validar e Publicar na Vercel
+
+on:
+  push:
+    branches:
+      - main
+
+env:
+  VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
+  VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
+
+jobs:
+  validar-e-publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 1. Baixar o código do repositório
+        uses: actions/checkout@v4
+
+      - name: 2. Validação básica do projeto (CI)
+        run: |
+          if [ ! -f "index.html" ]; then
+            echo "Erro: arquivo index.html não encontrado na raiz!"
+            exit 1
+          fi
+          if ! grep -qi "<header" index.html; then
+            echo "Erro: tag <header> obrigatória não encontrada no index.html!"
+            exit 1
+          fi
+          echo "Validação de CI concluída com sucesso!"
+
+      - name: 3. Instalar Vercel CLI
+        run: npm install --global vercel@latest
+
+      - name: 4. Build de Produção na Vercel
+        run: vercel build --prod --token=${{ secrets.VERCEL_TOKEN }}
+
+      - name: 5. Deploy na Vercel (CD)
+        run: vercel deploy --prebuilt --prod --token=${{ secrets.VERCEL_TOKEN }}
